@@ -25,9 +25,10 @@
         // Inizializziamo la mappa su una vista globale dell'Indonesia nel caso i dati tardino
         const map = L.map('map', { zoomControl: false }).setView([-2.5, 118], 5);
 
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-            attribution: '© CARTO'
-        }).addTo(map);
+       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
 
         L.control.zoom({ position: 'bottomright' }).addTo(map);
 
